@@ -13,11 +13,11 @@
 </div>
 
 > [!IMPORTANT]
-> **This copy is made for SECourses Patreon members.** Get the 1-click installer, the files and every update from this Patreon post: **[NVFP4 Model Converter Gradio App for FLUX: Windows & Linux](https://www.patreon.com/posts/148217625)**
+> **Made for SECourses Patreon members.** Get the 1-click installer, the files and every update from this Patreon post: **[NVFP4 Model Converter Gradio App for FLUX: Windows & Linux](https://www.patreon.com/posts/148217625)**
 >
 > Not a member, or have a question about the SECourses files? Ask me through [the About page of furkangozukara.com](https://furkangozukara.com/about/).
 >
-> Original project: [NVIDIA/Model-Optimizer](https://github.com/NVIDIA/Model-Optimizer)
+> Built on: [NVIDIA/Model-Optimizer](https://github.com/NVIDIA/Model-Optimizer)
 
 NVFP4 is a 4-bit number format that RTX 50 graphics cards run in hardware. This app converts a BF16 FLUX model to it with NVIDIA Model Optimizer and saves a file that ComfyUI loads. Our FLUX SRPO file came out at 6.32 GB.
 
